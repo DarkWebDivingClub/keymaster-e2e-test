@@ -18,7 +18,7 @@
         <keyvault.version>0.6.0</keyvault.version>
         <junit.version>5.13.1</junit.version>
         <surefire.version>3.5.2</surefire.version>
-        <testcontainers.version>1.20.6</testcontainers.version>
+        <testcontainers.version>1.21.4</testcontainers.version>
         <slf4j.version>2.0.9</slf4j.version>
         <logback.version>1.4.14</logback.version>
     </properties>
